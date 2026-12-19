@@ -2,5 +2,5 @@ git init
 git add .
 git commit -m "Handover Studio"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/handover-studio.git
+git remote add origin https://github.com/khumra02-arch/handover-studio.git
 git push -u origin main
