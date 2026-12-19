@@ -1,6 +1,17 @@
-git init
-git add .
-git commit -m "Handover Studio"
-git branch -M main
-git remote add origin https://github.com/khumra02-arch/handover-studio.git
-git push -u origin main
+name: Build Handover Studio
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify files
+        run: ls -la
